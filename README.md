@@ -1,5 +1,5 @@
 # NeoFits
----
+
 NeoFits is a fashion-themed landing page designed to showcase modern clothing and accessories in a stylish and user-friendly way.
 
 ⚙️ Technology
