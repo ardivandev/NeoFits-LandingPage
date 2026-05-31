@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Informasi Website -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="NeoFits Landing Page" />
+    <meta
+      name="keywords"
+      content="Landing Page, HTML, CSS, Bootstrap, Project Bootstrap, NeoFits"
+    />
+    <meta name="author" content="Ardivan Nur Raihan Rahman" />
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+
+    <title>NeoFits</title>
+
+    <!-- Link Style Internal CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Link Style Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Link Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inspiration&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-md bg-body-tertiary shadow-sm fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand font-custom" href="#">NeoFits</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#collections">Collections</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials">Testimonials</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+          <button type="button" class="btn" title="search"><i class="bi bi-search"></i></button>
+          <button type="button" class="btn" title="cart"><i class="bi bi-cart"></i></button>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Section Hero Start -->
+    <section class="container-custom-hero">
+      <div class="row px-5">
+        <div
+          class="col-md-6 text-center text-md-start d-md-flex flex-column justify-content-md-center align-items-md-start"
+        >
+          <h1>Elevate Your Fashion With <span class="font-custom">NeoFits</span></h1>
+          <p>
+            Discover trendy outfits, stylish accessories, and modern fashion essentials designed for
+            your everyday lifestyle.
+          </p>
+          <a href="#collections" class="btn btn-dark">Explore Collection</a>
+        </div>
+        <div class="col-md-6">
+          <img src="images/hero-img-section.png" alt="Hero Img" class="img-fluid" />
+        </div>
+      </div>
+    </section>
+    <!-- Section Hero End -->
+
+    <!-- Section About Start -->
+    <section class="container text-center p-5" id="about">
+      <h2 class="mb-3">About</h2>
+      <p>
+        NeoFits is a modern fashion brand that brings together style, comfort, and confidence in one
+        place. From trendy clothing to stylish accessories, we create fashion collections that help
+        you express your unique personality every day.
+      </p>
+    </section>
+    <!-- Section About End -->
+
+    <!-- Section Collections Start -->
+    <section class="container text-center p-5 collections-custom" id="collections">
+      <h2 class="mb-3">Explore Our Collections</h2>
+      <p class="mb-3">
+        Discover our latest fashion categories crafted to complete your modern and stylish look.
+      </p>
+      <div class="row mb-md-2">
+        <div class="col-12 col-md-4 mb-2 position-relative p-2">
+          <a href="#">
+            <img src="images/collections/t-shirt.jpg" alt="T-Shirt" class="img-fluid border" />
+          </a>
+          <div class="position-absolute top-0 start-50 translate-middle mt-3">
+            <p class="bg-body-tertiary p-2 shadow-lg rounded"><b>T-Shirt</b></p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 mb-2 position-relative p-2">
+          <a href="#">
+            <img src="images/collections/hoodie.jpg" alt="Hoodie" class="img-fluid border" />
+          </a>
+          <div class="position-absolute top-0 start-50 translate-middle mt-3">
+            <p class="bg-body-tertiary p-2 shadow-lg rounded"><b>Hoodie</b></p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 mb-2 position-relative p-2">
+          <a href="#">
+            <img src="images/collections/pants.jpg" alt="Pants" class="img-fluid border" />
+          </a>
+          <div class="position-absolute top-0 start-50 translate-middle mt-3">
+            <p class="bg-body-tertiary p-2 shadow-lg rounded"><b>Pants</b></p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-12 col-md-4 mb-2 position-relative p-2">
+          <a href="#">
+            <img src="images/collections/caps.jpg" alt="Caps" class="img-fluid border" />
+          </a>
+          <div class="position-absolute top-0 start-50 translate-middle mt-3">
+            <p class="bg-body-tertiary p-2 shadow-lg rounded"><b>Caps</b></p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 mb-2 position-relative p-2">
+          <a href="#">
+            <img src="images/collections/glasses.jpg" alt="Glasses" class="img-fluid border" />
+          </a>
+          <div class="position-absolute top-0 start-50 translate-middle mt-3">
+            <p class="bg-body-tertiary p-2 shadow-lg rounded"><b>Glasses</b></p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 mb-2 position-relative p-2">
+          <a href="#">
+            <img src="images/collections/sneakers.jpg" alt="Sneakers" class="img-fluid border" />
+          </a>
+          <div class="position-absolute top-0 start-50 translate-middle mt-3">
+            <p class="bg-body-tertiary p-2 shadow-lg rounded"><b>Sneakers</b></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Section Collections End -->
+
+    <!-- Section Testimonials Start -->
+    <section class="container p-5" id="testimonials">
+      <h2 class="mb-3 text-center">Testimonials</h2>
+      <div class="row g-3">
+        <div class="col-12 col-lg-4">
+          <div class="custom-col-testimonials rounded p-3 d-flex align-items-center gap-3">
+            <img src="images/avatars/avatar-icon1.png" alt="" class="img-fluid" />
+            <p class="mb-0">
+              “NeoFits completely upgraded my style. The quality feels premium and the designs are
+              super modern.”
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="custom-col-testimonials rounded p-3 d-flex align-items-center gap-3">
+            <img src="images/avatars/avatar-icon2.png" alt="" class="img-fluid" />
+            <p class="mb-0">
+              “I love shopping at NeoFits because the products are stylish, comfortable, and
+              affordable at the same time.”
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="custom-col-testimonials rounded p-3 d-flex align-items-center gap-3">
+            <img src="images/avatars/avatar-icon3.png" alt="" class="img-fluid" />
+            <p class="mb-0">
+              “The hoodies and accessories are amazing. Everything matches perfectly with my
+              everyday outfits.”
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="custom-col-testimonials rounded p-3 d-flex align-items-center gap-3">
+            <img src="images/avatars/avatar-icon4.png" alt="" class="img-fluid" />
+            <p class="mb-0">
+              “Fast delivery, great customer service, and the products look exactly like the
+              pictures.”
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="custom-col-testimonials rounded p-3 d-flex align-items-center gap-3">
+            <img src="images/avatars/avatar-icon5.png" alt="" class="img-fluid" />
+            <p class="mb-0">
+              “NeoFits has become my favorite fashion store. The collections always look trendy and
+              fresh.”
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="custom-col-testimonials rounded p-3 d-flex align-items-center gap-3">
+            <img src="images/avatars/avatar-icon6.png" alt="" class="img-fluid" />
+            <p class="mb-0">
+              “From t-shirts to sneakers, every item feels fashionable and high quality. Highly
+              recommended!”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Section Testimonials End -->
+
+    <!-- Section Contact Start -->
+    <section class="container p-5" id="contact">
+      <h2 class="mb-3 text-center">Contact</h2>
+      <form action="" method="post">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="email" placeholder="name@example.com" />
+        </div>
+        <div class="mb-3">
+          <label for="order" class="form-label">Order</label>
+          <textarea class="form-control" id="order" rows="3"></textarea>
+        </div>
+        <div class="mb-3">
+          <button type="submit" class="btn btn-dark">Submit</button>
+          <button type="reset" class="btn btn-danger">Reset</button>
+        </div>
+      </form>
+    </section>
+    <!-- Section Contact End -->
+
+    <!-- Footer Start -->
+    <footer class="px-3 py-4 p-md-4 bg-black">
+      <p class="text-center text-white fw-bold">Copyright &copy; Ardivan Nur Raihan Rahman 2026</p>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Link Script Bootstrap -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
